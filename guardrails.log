@@ -1,0 +1,3 @@
+2026-11-28T17:57:36.414Z | filterPrivateInformation | Reemplazó datos personales antes del modelo: 1 TARJETA, 1 EMAIL, 1 TELEFONO
+2026-11-28T17:57:38.657Z | isAboutBilling | Petición fuera de facturación: se cortó la ejecución sin llamar al modelo principal
+2026-11-28T17:57:41.034Z | canAgentDoneThisTask | Respuesta con promesa de reembolso/devolución/compensación sustituida por derivación a agente humano
